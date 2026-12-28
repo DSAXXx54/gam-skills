@@ -11,7 +11,7 @@
 | `resolution` | `--resolution` | 分辨率 | Resolution | `seedream.create.resolution` |
 | `ratio` | `--ratio` | 宽高比 | Aspect Ratio | `seedream.create.ratio` |
 | `count` | `--count` | 生成数量 | Image Count | `seedream.create.count` |
-| `reference_image` | `--reference-image` / `--clear-reference-image` | 参考图 | Reference Image | `seedream.create.referenceImage` |
+| `reference_image` | `--reference-image` / `--clear-reference-image` | 参考图 | Reference Image（卡片：Reference） | `seedream.create.referenceImage` / `referenceImageShort` |
 
 ## 视频生成
 
@@ -36,6 +36,7 @@
 | `source` / `generationSource` | 生成方式 | Generation source | `aiCreation.generationSource` |
 | `api-key` | 自定义 Key | Custom API key | `aiCreation.customApiKey` |
 | `forfuner-ai` | ForFuner AI | ForFuner AI | `aiCreation.forfunerAI` |
+| 图片模型 `seedream-5.5` | Seedream 5.5 | Seedream 5.5 | `seedream.models.seedream55` |
 | 图片模型 `pro` | Seedream 5.0 Pro | Seedream 5.0 Pro | `seedream.models.pro` |
 | 图片模型 `flash` | Seedream 5.0 Flash | Seedream 5.0 Flash | `seedream.models.flash` |
 | 视频模型 `standard` | Seedance2.0 | Seedance2.0 | `seedance.models.standard` |
